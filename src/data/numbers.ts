@@ -41,4 +41,87 @@ export const NUMBERS_DATA: NumberItem[] = [
   { num: 95, jp: '九十五 [きゅうじゅうご]', romaji: 'Kyuu-juu-go', bn: 'পঁচানব্বই', isEven: false },
   { num: 99, jp: '九十九 [きゅうじゅうきゅう]', romaji: 'Kyuu-juu-kyuu', bn: 'নিরানব্বই', isEven: false },
   { num: 100, jp: '百 [ひゃく]', romaji: 'Hyaku', bn: 'একশত', isEven: true, counterExample: { people: '百人 [ひゃくにん]', items: '百個 [ひゃっこ]' } },
+  { num: 1000, jp: '千 [せん]', romaji: 'Sen', bn: 'এক হাজার (১,০০০)', isEven: true, counterExample: { people: '千人 [せんにん]', items: '千個 [せんこ]' } },
+  { num: 10000, jp: '万 [まん]', romaji: 'Man / Ichi-man', bn: 'দশ হাজার (১০,০০০)', isEven: true, counterExample: { people: '万人 [まんにん]', items: '万個 [まんこ]' } },
 ];
+
+// Special Counters Data according to Mind Map
+export const COUNTERS_DATA = [
+  {
+    category: 'Frequency (Kai - 回)',
+    titleBn: 'পুনরাবৃত্তি / বার গণনা (Frequency - 回)',
+    items: [
+      { jp: '一回 [いっかい]', romaji: 'Ikkai', bn: '১ বার (Once)' },
+      { jp: '二回 [にかい]', romaji: 'Nikai', bn: '২ বার (Twice)' },
+      { jp: '三回 [さんかい]', romaji: 'Sankai', bn: '৩ বার (3 times)' },
+      { jp: '何回 [なんかい]', romaji: 'Nankai', bn: 'কত বার? (How many times?)' },
+    ]
+  },
+  {
+    category: 'Small Objects (Ko - 個)',
+    titleBn: 'ছোট বস্তু ও ফল গণনা (Small Objects - 個)',
+    items: [
+      { jp: '一個 [いっこ]', romaji: 'Ikko', bn: '১ টি (1 item)' },
+      { jp: '二個 [にこ]', romaji: 'Niko', bn: '২ টি (2 items)' },
+      { jp: '三個 [さんこ]', romaji: 'Sanko', bn: '৩ টি (3 items)' },
+      { jp: '何個 [なんこ]', romaji: 'Nanko', bn: 'কয়টি? (How many items?)' },
+    ]
+  },
+  {
+    category: 'Pairs & Shoes (Soku - 足)',
+    titleBn: 'জোড়া ও জুতো/মোজা গণনা (Pairs/Shoes - 足)',
+    items: [
+      { jp: '一足 [いっそく]', romaji: 'Issoku', bn: '১ জোড়া জুতো/মোজা' },
+      { jp: '二足 [にそく]', romaji: 'Nisoku', bn: '২ জোড়া' },
+      { jp: '三足 [さんぞく]', romaji: 'Sanzoku', bn: '৩ জোড়া (ব্যতিক্রম sound)' },
+      { jp: '何足 [なんぞく]', romaji: 'Nanzoku', bn: 'কত জোড়া?' },
+    ]
+  }
+];
+
+// Time & Calendar Data according to Mind Map
+export const TIME_CALENDAR_DATA = {
+  clockHours: [
+    { jp: '一時 [いちじ]', romaji: 'Ichiji', bn: '১টা' },
+    { jp: '二時 [にじ]', romaji: 'Niji', bn: '২টা' },
+    { jp: '三時 [さんじ]', romaji: 'Sanji', bn: '৩টা' },
+    { jp: '四時 [よじ]', romaji: 'Yoji (ব্যতিক্রম)', bn: '৪টা' },
+    { jp: '七時 [しちじ]', romaji: 'Shichiji', bn: '৭টা' },
+    { jp: '九時 [くじ]', romaji: 'Kuji (ব্যতিক্রম)', bn: '৯টা' },
+    { jp: '何時 [なんじ]', romaji: 'Nanji', bn: 'কয়টা? (What time?)' },
+  ],
+  clockMinutes: [
+    { jp: '一分 [いっぷん]', romaji: 'Ippun', bn: '১ মিনিট' },
+    { jp: '二分 [にふん]', romaji: 'Nifun', bn: '২ মিনিট' },
+    { jp: '三分 [さんぷん]', romaji: 'Sanpun', bn: '৩ মিনিট' },
+    { jp: '五分 [ごふん]', romaji: 'Gofun', bn: '৫ মিনিট' },
+    { jp: '十分 [じゅっぷん]', romaji: 'Juppun', bn: '১০ মিনিট' },
+    { jp: '何分 [なんぷん]', romaji: 'Nanpun', bn: 'কত মিনিট?' },
+  ],
+  daysOfWeek: [
+    { jp: '月曜日 [げつようび]', romaji: 'Getsuyoubi', bn: 'সোমবার (Moon Day)' },
+    { jp: '火曜日 [かようび]', romaji: 'Kayoubi', bn: 'মঙ্গলবার (Fire Day)' },
+    { jp: '水曜日 [すいようび]', romaji: 'Suiyoubi', bn: 'বুধবার (Water Day)' },
+    { jp: '木曜日 [もくようび]', romaji: 'Mokuyoubi', bn: 'বৃহস্পতিবার (Tree Day)' },
+    { jp: '金曜日 [きんようび]', romaji: 'Kinyoubi', bn: 'শুক্রবার (Gold/Metal Day)' },
+    { jp: '土曜日 [どようび]', romaji: 'Doyoubi', bn: 'শনিবার (Earth Day)' },
+    { jp: '日曜日 [にちようび]', romaji: 'Nichiyoubi', bn: 'রবিবার (Sun Day)' },
+  ],
+  weeksDuration: [
+    { jp: '一週間 [いっしゅうかん]', romaji: 'Isshuukan', bn: '১ সপ্তাহ ধরে' },
+    { jp: '二週間 [にしゅうかん]', romaji: 'Nishuukan', bn: '২ সপ্তাহ ধরে' },
+    { jp: '何週間 [なんしゅうかん]', romaji: 'Nanshuukan', bn: 'কত সপ্তাহ ধরে?' },
+  ],
+  monthsYear: [
+    { jp: '一月 [いちがつ]', romaji: 'Ichigatsu', bn: 'জানুয়ারি (১ম মাস)' },
+    { jp: '四月 [しがつ]', romaji: 'Shigatsu (ব্যতিক্রম)', bn: 'এপ্রিল (৪র্থ মাস)' },
+    { jp: '七月 [しちがつ]', romaji: 'Shichigatsu', bn: 'জুলাই (৭ম মাস)' },
+    { jp: '九月 [くがつ]', romaji: 'Kugatsu (ব্যতিক্রম)', bn: 'সেপ্টেম্বর (৯ম মাস)' },
+    { jp: '十二月 [じゅうにがつ]', romaji: 'Juunigatsu', bn: 'ডিসেম্বর (১২তম মাস)' },
+  ],
+  yearsDuration: [
+    { jp: '一年 [いちねん]', romaji: 'Ichinen', bn: '১ বছর' },
+    { jp: '今年 [ことし]', romaji: 'Kotoshi', bn: 'এই বছর' },
+    { jp: '来年 [らいねん]', romaji: 'Rainen', bn: 'আগামী বছর' },
+  ]
+};

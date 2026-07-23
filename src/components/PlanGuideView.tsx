@@ -95,6 +95,87 @@ export const PlanGuideView: React.FC<PlanGuideViewProps> = ({ setActiveTab }) =>
         </div>
       </div>
 
+      {/* Mind Map Overview & Special Rules */}
+      <div className="bg-gradient-to-br from-indigo-900 via-purple-900 to-stone-900 rounded-3xl p-6 sm:p-8 text-white space-y-6 shadow-xl border-2 border-indigo-200">
+        <div className="flex items-center gap-3 border-b border-indigo-700/60 pb-4">
+          <span className="text-3xl">🗺️</span>
+          <div>
+            <span className="text-xs font-black text-amber-400 uppercase tracking-widest">মাইন্ডম্যাপ সমন্বয় নির্দেশিকা</span>
+            <h2 className="text-xl sm:text-2xl font-black text-white">উচ্চারণ নিয়ম ও আত্মপরিচয় (Pronunciation Rules & Jikoshoukai)</h2>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {/* Pronunciation Rules */}
+          <div className="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-5 space-y-3">
+            <h3 className="text-amber-300 font-black text-base flex items-center gap-2">
+              <Zap className="w-4 h-4 text-amber-400" />
+              <span>উচ্চারণ ও বানানের ৩টি বিশেষ নিয়ম</span>
+            </h3>
+            <ul className="text-xs text-indigo-100 space-y-2 leading-relaxed">
+              <li className="bg-black/20 p-2.5 rounded-xl border border-white/5">
+                <strong className="text-white">১. ছোট 'っ' (Small Tsu / Double Consonant):</strong> পরে কোনো ব্যঞ্জনবর্ণ থাকলে উচ্চারণ দ্বিত্ব হয়। যেমন: きっと (Kitto = নিশ্চয়ই), がっこう (Gakkou = স্কুল)।
+              </li>
+              <li className="bg-black/20 p-2.5 rounded-xl border border-white/5">
+                <strong className="text-white">২. -desu / -masu এর উ-ধ্বনি (Light 'u'):</strong> です (Desu) ও ます (Masu) এর শেষে 'u' সাইলেন্ট বা খুব হালকা শুনা যায় (যেমন: ডেস, মাস)।
+              </li>
+              <li className="bg-black/20 p-2.5 rounded-xl border border-white/5">
+                <strong className="text-white">৩. 'ん' (N sound) এর পরিবর্তন:</strong> p, b, m উচ্চারণের আগে 'ん' ধ্বনি 'm' এর মতো শোনায় (যেমন: しんぶん &rarr; Shimbun)।
+              </li>
+            </ul>
+          </div>
+
+          {/* Self Introduction (Jikoshoukai) */}
+          <div className="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-5 space-y-3">
+            <h3 className="text-emerald-300 font-black text-base flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-emerald-400" />
+              <span>আত্মপরিচয় (Self-Intro / Jikoshoukai - 自己紹介)</span>
+            </h3>
+            <div className="text-xs text-indigo-100 space-y-2 leading-relaxed">
+              <div className="bg-black/20 p-2 rounded-xl border border-white/5 flex items-center justify-between">
+                <div>
+                  <span className="font-jp text-white text-sm font-bold">初めまして (Hajimemashite)</span>
+                  <p className="text-[11px] text-indigo-200">প্রথমবার দেখা হয়ে ভালো লাগলো</p>
+                </div>
+                <button onClick={() => speakJapanese('初めまして')} className="bg-emerald-500 hover:bg-emerald-400 text-white p-2 rounded-lg font-bold text-[10px]">
+                  🔊
+                </button>
+              </div>
+
+              <div className="bg-black/20 p-2 rounded-xl border border-white/5 flex items-center justify-between">
+                <div>
+                  <span className="font-jp text-white text-sm font-bold">私は [নাম] です (Watashi wa... desu)</span>
+                  <p className="text-[11px] text-indigo-200">আমার নাম [নাম]</p>
+                </div>
+                <button onClick={() => speakJapanese('私はラヒムです')} className="bg-emerald-500 hover:bg-emerald-400 text-white p-2 rounded-lg font-bold text-[10px]">
+                  🔊
+                </button>
+              </div>
+
+              <div className="bg-black/20 p-2 rounded-xl border border-white/5 flex items-center justify-between">
+                <div>
+                  <span className="font-jp text-white text-sm font-bold">バングラデシュから 来ました</span>
+                  <p className="text-[11px] text-indigo-200">বাংলাদেশ থেকে এসেছি (Banguradeshu kara kimashita)</p>
+                </div>
+                <button onClick={() => speakJapanese('バングラデシュから来ました')} className="bg-emerald-500 hover:bg-emerald-400 text-white p-2 rounded-lg font-bold text-[10px]">
+                  🔊
+                </button>
+              </div>
+
+              <div className="bg-black/20 p-2 rounded-xl border border-white/5 flex items-center justify-between">
+                <div>
+                  <span className="font-jp text-white text-sm font-bold">よろしくお願いします (Yoroshiku...)</span>
+                  <p className="text-[11px] text-indigo-200">আপনার সহযোগিতা কামনা করছি</p>
+                </div>
+                <button onClick={() => speakJapanese('よろしくお願いします')} className="bg-emerald-500 hover:bg-emerald-400 text-white p-2 rounded-lg font-bold text-[10px]">
+                  🔊
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Quick Audio Tester */}
       <div className="bg-amber-50 border-2 border-amber-200 rounded-3xl p-6 sm:p-8 space-y-4 shadow-sm">
         <div className="flex items-center gap-3">
