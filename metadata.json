@@ -1,0 +1,6 @@
+{
+  "name": "সহজ জাপানি ভাষা শিক্ষা - Japanese Learning in Bengali",
+  "description": "বাংলা মাধ্যমে সহজে জাপানি ভাষা (হিরাগানা, কাটাকানা, কানজি, শব্দ গঠন, সংখ্যা ও গণনা, ব্যাকরণ, অডিও উচ্চারণ ও এআই শিক্ষক) শেখার সম্পূর্ণ অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,151 @@
+import { SentenceItem } from '../types';
+
+export const SENTENCES_LIST_3: SentenceItem[] = [
+  // -------------------------------------------------------------
+  // Category: Office & Workplace (অফিস ও কর্মক্ষেত্র)
+  // -------------------------------------------------------------
+  {
+    id: 's-off-1',
+    jp: 'お世話になっております。ABC会社の アハメドです。',
+    romaji: 'Osewa ni natte orimasu. ABC kaisha no Ahamedo desu.',
+    bn: 'আপনার সহযোগিতার জন্য ধন্যবাদ। আমি ABC কোম্পানির আহমেদ বলছি।',
+    category: 'official',
+    categoryNameBn: 'অফিসিয়াল ও বিজনেস',
+    contextBn: 'ক্লায়েন্ট বা বাইরের কোম্পানির সাথে ইমেইল বা ফোনে সম্ভাষণের আদর্শ বাক্য।',
+    grammarTipBn: 'お世話になっております বিজনেস যোগাযোগের সবচেয়ে প্রচলিত অতি-বিনয়ী রূপ।',
+    breakdown: [
+      { jp: 'お世話になっております', romaji: 'Osewa ni natte orimasu', bn: 'সহযোগিতার কৃতজ্ঞতা', role: 'Honorific Phrase' },
+      { jp: '会社', romaji: 'Kaisha', bn: 'কোম্পানি', role: 'Noun' },
+      { jp: 'です', romaji: 'desu', bn: 'হই/বলছি', role: 'Copula' },
+    ],
+  },
+  {
+    id: 's-off-2',
+    jp: '本日の 会議の 資料を 送信いたしました。ご確認ください。',
+    romaji: 'Honjitsu no kaigi no shiryou o soushin itashimashita. Gokakunin kudasai.',
+    bn: 'আজকের মিটিংয়ের নথিপত্র ইমেইলে পাঠিয়েছি। অনুগ্রহ করে একটু চেক করে নেবেন।',
+    category: 'official',
+    categoryNameBn: 'অフিসিয়াল ও বিজনেস',
+    contextBn: 'সহকর্মী বা বসকে মিটিং ডকুমেন্টস প্রেরণের পর বিনীত মেসেজ।',
+    grammarTipBn: 'いたしました হলো しました এর অতি-বিনয়ী রূপ (Kenjougo)।',
+    breakdown: [
+      { jp: '本日', romaji: 'Honjitsu', bn: 'আজকের দিন', role: 'Formal Time' },
+      { jp: '資料', romaji: 'Shiryou', bn: 'নথিপত্র/ডকুমেন্ট', role: 'Object' },
+      { jp: '送信いたしました', romaji: 'Soushin itashimashita', bn: 'প্রেরণ করেছি', role: 'Humble Verb' },
+      { jp: 'ご確認ください', romaji: 'Gokakunin kudasai', bn: 'চেক করে নেবেন', role: 'Honorific Request' },
+    ],
+  },
+  {
+    id: 's-off-3',
+    jp: '少々 お待ちいただけますでしょうか？確認して まいります。',
+    romaji: 'Shouchou omachi itadakemasu de shou ka? Kakunin shite mairimasu.',
+    bn: 'একটু কষ্ট করে অপেক্ষা করবেন কি? আমি বিষয়টি চেক করে আসছি।',
+    category: 'official',
+    categoryNameBn: 'অফিসিয়াল ও বিজনেস',
+    contextBn: 'গ্রাহক বা বসকে কোনো তথ্য নিশ্চিত হতে অপেক্ষা করার আবেদন।',
+    grammarTipBn: 'まいります হলো 行きます/来ます এর বিনীত বিনয়ী রূপ (Humble Form)।',
+    breakdown: [
+      { jp: '少々', romaji: 'Shouchou', bn: 'একটু সময়', role: 'Adverb' },
+      { jp: 'お待ちいただけますか', romaji: 'Omachi itadakemasu ka', bn: 'অপেক্ষা করবেন কি?', role: 'Polite Request' },
+      { jp: '確認してまいります', romaji: 'Kakunin shite mairimasu', bn: 'চেক করে আসছি', role: 'Humble Action' },
+    ],
+  },
+  {
+    id: 's-off-4',
+    jp: '承知いたしました。至急 対応させていただきます。',
+    romaji: 'Shouchi itashimashita. Shikyuu taiou sasete itadakimasu.',
+    bn: 'আমি বুঝতে পেরেছি। জরুরি ভিত্তিতে বিষয়টি সমাধান করে দিচ্ছি।',
+    category: 'official',
+    categoryNameBn: 'অফিসিয়াল ও বিজনেস',
+    contextBn: 'বসের নির্দেশ পাওয়ার পর তৎক্ষণাৎ কাজে লেগে যাওয়ার সম্মতি প্রকাশ।',
+    grammarTipBn: '承知いたしました = 了解しました এর বিজনেসের ক্ষেত্রে ব্যবহৃত অতি-বিনয়ী রূপ।',
+    breakdown: [
+      { jp: '承知いたしました', romaji: 'Shouchi itashimashita', bn: 'বুঝেছি ও গ্রহণ করেছি', role: 'Phrase' },
+      { jp: '至急', romaji: 'Shikyuu', bn: 'জরুরি ভিত্তিতে', role: 'Adverb' },
+      { jp: '対応させていただきます', romaji: 'Taiou sasete itadakimasu', bn: 'ব্যবস্থা গ্রহণ করছি', role: 'Humble Verb' },
+    ],
+  },
+
+  // -------------------------------------------------------------
+  // Category: Workplace & Industrial Factory (কারখানা ও কর্মক্ষেত্র)
+  // -------------------------------------------------------------
+  {
+    id: 's-work-1',
+    jp: '作業を 始める前に、必ず 安全確認を 行ってください。',
+    romaji: 'Sagyou o hajimeru mae ni, kanarazu anzen kakunin o okonaotte kudasai.',
+    bn: 'কাজ শুরু করার পূর্বে অবশ্যই সেফটি/নিরাপত্তা নিশ্চিত করে নিন।',
+    category: 'workplace',
+    categoryNameBn: 'কর্মস্থল ও কারখানা',
+    contextBn: 'কারখানায় কাজ শুরুর আগে সেফটি প্রোটোকল মেনে চলার কঠোর নির্দেশনা।',
+    grammarTipBn: '～前に (Mae ni) = করার পূর্বে। 必ず (Kanarazu) = অবশ্যই।',
+    breakdown: [
+      { jp: '作業', romaji: 'Sagyou', bn: 'কাজ/অপারেশন', role: 'Noun' },
+      { jp: '始める前に', romaji: 'Hajimeru mae ni', bn: 'শুরু করার আগে', role: 'Time Structure' },
+      { jp: '安全確認', romaji: 'Anzen kakunin', bn: 'নিরাপত্তা চেক', role: 'Noun' },
+      { jp: '行ってください', romaji: 'Okonaotte kudasai', bn: 'সম্পন্ন করুন', role: 'Polite Request' },
+    ],
+  },
+  {
+    id: 's-work-2',
+    jp: '機械に 異常が 発生した場合は、すぐに 非常ボタンを 押してください。',
+    romaji: 'Kikai ni ijou ga発生(hissei)shita baai wa, sugu ni hijou botan o oshite kudasai.',
+    bn: 'যন্ত্রপাতিতে কোনো সমস্যা দেখা দিলে অবিলম্বে ইমার্জেন্সি বাটনে চাপ দিন।',
+    category: 'workplace',
+    categoryNameBn: 'কর্মস্থল ও কারখানা',
+    contextBn: 'কারখানার জরুরি পরিস্থিতিতে বাটন চেপে মেশিন বন্ধ করার নিয়মাবলী।',
+    grammarTipBn: '～場合は (Baai wa) = কোনো বিশেষ ক্ষেত্রে। 非常ボタン = ইমার্জেন্সি বাটন।',
+    breakdown: [
+      { jp: '機械', romaji: 'Kikai', bn: 'মেশিন/যন্ত্রপাতি', role: 'Noun' },
+      { jp: '異常', romaji: 'Ijou', bn: 'ত্রুটি/সমস্যা', role: 'Noun' },
+      { jp: '非常ボタン', romaji: 'Hijou botan', bn: 'জরুরি বাটন', role: 'Noun' },
+      { jp: '押してください', romaji: 'Oshite kudasai', bn: 'চাপ দিন', role: 'Request' },
+    ],
+  },
+  {
+    id: 's-work-3',
+    jp: 'ヘルメットと 保護メガネの 着用が 義務付けられています。',
+    romaji: 'Herumetto to hogomegane no chakuyou ga gimuzukerarete imasu.',
+    bn: 'হেলমেট এবং প্রতিরক্ষা চশমা পরিধান করা বাধ্যতামূলক।',
+    category: 'workplace',
+    categoryNameBn: 'কর্মস্থল ও কারখানা',
+    contextBn: 'কনস্ট্রাকশন ও ইন্ডাস্ট্রিতে সুরক্ষা সরঞ্জাম নিশ্চিতকরণের নোটিশ।',
+    grammarTipBn: '義務付ける (Gimuzukeru) = বাধ্যতামূলক করা।',
+    breakdown: [
+      { jp: 'ヘルメット', romaji: 'Herumetto', bn: 'হেলমেট', role: 'Noun' },
+      { jp: '保護メガネ', romaji: 'Hogomegane', bn: 'সেফটি গ্লাস', role: 'Noun' },
+      { jp: '着用', romaji: 'Chakuyou', bn: 'পরিধান', role: 'Noun' },
+      { jp: '義務付けられています', romaji: 'Gimuzukerarete imasu', bn: 'বাধ্যতামূলক করা হয়েছে', role: 'Passive Verb' },
+    ],
+  },
+  {
+    id: 's-work-4',
+    jp: '本日の 生産目標は 1000個です。みんなで 協力しましょう。',
+    romaji: 'Honjitsu no seisan mokuhyou wa sen ko desu. Minna de kyouryoku shimashou.',
+    bn: 'আজকের উৎপাদন লক্ষ্যমাত্রা ১,০০০ পিস। চলুন সবাই মিলে সহযোগিতা করে কাজ শেষ করি।',
+    category: 'workplace',
+    categoryNameBn: 'কর্মস্থল ও কারখানা',
+    contextBn: 'উৎপাদন লাইনে ডেইলি প্রোডাকশন টার্গেট ঘোষণা।',
+    grammarTipBn: '～個 (Ko) হলো ছোট বস্তুর গণনার কাউন্টার। 協力する = সহযোগিতা করা।',
+    breakdown: [
+      { jp: '生産目標', romaji: 'Seisan mokuhyou', bn: 'উৎপাদন লক্ষ্যমাত্রা', role: 'Noun' },
+      { jp: '1000個', romaji: 'Sen ko', bn: '১০০০টি/পিস', role: 'Counter' },
+      { jp: '協力しましょう', romaji: 'Kyouryoku shimashou', bn: 'সহযোগিতা করি চলুন', role: 'Volitional' },
+    ],
+  },
+  {
+    id: 's-work-5',
+    jp: '報告・連絡・相談（ホウレンソウ）を 徹底してください。',
+    romaji: 'Houkoku, Renraku, Soudan (Hourensou) o tettei shite kudasai.',
+    bn: 'রিপোর্ট, যোগাযোগ এবং পরামর্শের (হোরেনসো) নিয়মটি কঠোরভাবে বাস্তবায়ন করুন।',
+    category: 'workplace',
+    categoryNameBn: 'কর্মস্থল ও কারখানা',
+    contextBn: 'জাপানি কর্মক্ষেত্রের সুপরিচিত ৩টি স্তম্ভ (Houkoku + Renraku + Soudan)।',
+    grammarTipBn: 'ホウレンソウ (Hourensou) জাপানি ম্যানেজমেন্টের সবচেয়ে প্রসিদ্ধ কালচার।',
+    breakdown: [
+      { jp: '報告', romaji: 'Houkoku', bn: 'রিপোর্ট প্রদান', role: 'Noun' },
+      { jp: '連絡', romaji: 'Renraku', bn: 'যোগাযোগ রাখা', role: 'Noun' },
+      { jp: '相談', romaji: 'Soudan', bn: 'পরামর্শ নেয়া', role: 'Noun' },
+      { jp: '徹底してください', romaji: 'Tettei shite kudasai', bn: 'কঠোরভাবে মেনে চলুন', role: 'Request' },
+    ],
+  },
+];
